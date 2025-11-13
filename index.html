@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdellah Bensalem - Press & Go</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+    body {
+      background: radial-gradient(circle at top, #0a0f1f, #000);
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.5);
+      backdrop-filter: blur(10px);
+      width: 320px;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .avatar {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      border: 3px solid #00bfff;
+      object-fit: cover;
+    }
+
+    h1 {
+      margin: 10px 0 5px;
+      font-size: 1.6rem;
+      font-weight: 600;
+    }
+
+    h2 {
+      margin: 0 0 20px;
+      font-size: 1rem;
+      color: #00bfff;
+      letter-spacing: 1px;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: #ccc;
+      margin-bottom: 25px;
+    }
+
+    a {
+      display: block;
+      text-decoration: none;
+      color: #fff;
+      background: #0a84ff;
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 30px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      background: #0072e3;
+      transform: scale(1.05);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      color: #555;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="avatar" src="https://raw.githubusercontent.com/abdellahbensalem/pressandgo.github.io/main/logo.png" alt="Press & Go Logo">
+    <h1>Abdellah Bensalem</h1>
+    <h2>PRESS & GO</h2>
+    <p>Choisissez une méthode — je réponds vite.</p>
+
+    <a href="mailto:pressandgo.business@outlook.com">📧 Email</a>
+    <a href="https://wa.me/2135562225914">💬 WhatsApp</a>
+    <a href="https://www.instagram.com/realpressandgo?igsh=MXE2N3RpbDFxMHA3MQ==">📸 Instagram</a>
+  </div>
+
+  <footer>© 2025 Press & Go</footer>
+</body>
+</html>
+
